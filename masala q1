@@ -1,0 +1,49 @@
+# #1 - masala
+# a=int(input())
+# print(f"Assalomu alykum, {a}!")
+from struct import pack_into
+
+
+# #2-masala
+# a=list(map(int,input().split()))
+# print(max(a))
+
+# #3-masala
+# a=input()
+# print(a[::-1])
+
+# #4-masala
+# a=list(map(int,input().split()))
+# b=0
+# for i in a:
+#     b+=i
+# print(b)
+
+# #5-masala
+# a=input()
+# print(a.title())
+
+# #6-masala
+# def toqchecker(son):
+#     b=0
+#     for i in range(1,son+1):
+#         if son%i==0:
+#             b+=1
+#     if b==2:
+#         return True
+#     else:
+#         return False
+# son = int(input())
+# print(toqchecker(son))
+
+# #7-masala
+# def matn(harf):
+#     natija = {}
+#     for i in harf:
+#         if i not in natija:
+#             natija[i]=0
+#         if i in harf:
+#             natija[i]+=1
+#     return natija
+# harf = input()
+# print(matn(harf))
